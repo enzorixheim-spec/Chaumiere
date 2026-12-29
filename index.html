@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>La Chaumière aux Livres</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1b2c3f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Chaumière">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="icon" href="icone-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main>
+<!-- ───────────── MAISON ───────────── -->
+<section id="v-maison" class="vue">
+  <div class="scene" id="scene">
+<svg viewBox="0 0 400 360" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Une chaumière au toit de champignon, au milieu de la forêt">
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--s1)"/><stop offset=".6" style="stop-color:var(--s2)"/><stop offset="1" style="stop-color:var(--s3)"/></linearGradient>
+    <radialGradient id="toit" cx=".4" cy=".2" r=".95"><stop offset="0" stop-color="#e2604a"/><stop offset=".55" stop-color="#bd3b2c"/><stop offset="1" stop-color="#7f2320"/></radialGradient>
+    <linearGradient id="mur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9a878"/><stop offset=".3" stop-color="#f3dfb4"/><stop offset="1" stop-color="#dcbd8b"/></linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#ffd777" stop-opacity=".75"/><stop offset="1" stop-color="#ffb84a" stop-opacity="0"/></radialGradient>
+    <g id="pin"><path d="M0 0 L-9 22 H-4 L-15 44 H-7 L-20 70 H20 L7 44 H15 L4 22 H9Z"/><rect x="-3" y="70" width="6" height="10"/></g>
+    <g id="champi"><path d="M-3 0 Q-4 -8 -2.5 -11 H2.500 Q4 -8 3 0Z" fill="#f6e6c5"/><path d="M-10 -9 Q-9 -21 0 -21 Q9 -21 10 -9 Q0 -6 -10 -9Z" fill="#c9402f"/><circle cx="-4" cy="-14" r="1.700" fill="#fbeed3"/><circle cx="3" cy="-17" r="1.500" fill="#fbeed3"/><circle cx="5" cy="-12" r="1.200" fill="#fbeed3"/></g>
+    <g id="fleur"><path d="M0 0 Q1 -8 0 -13" stroke="#6f9a4c" stroke-width="1.500" fill="none"/><g class="pet"><circle cx="0" cy="-17" r="2.600"/><circle cx="3.500" cy="-14.500" r="2.600"/><circle cx="2" cy="-11" r="2.600"/><circle cx="-2" cy="-11" r="2.600"/><circle cx="-3.500" cy="-14.500" r="2.600"/></g><circle cx="0" cy="-14" r="2" fill="#ffd566"/></g>
+  </defs>
+  <rect width="400" height="360" fill="url(#ciel)"/>
+  <g class="etoiles" fill="#fff6d8"><circle cx="38" cy="50" r="1.300"/><circle cx="82" cy="24" r="1"/><circle cx="118" cy="66" r="1.500"/><circle cx="160" cy="34" r="1"/><circle cx="212" cy="18" r="1.400"/><circle cx="256" cy="52" r="1"/><circle cx="352" cy="110" r="1.300"/><circle cx="376" cy="34" r="1"/><circle cx="24" cy="112" r="1"/><circle cx="288" cy="22" r="1.200"/><path d="M62 84l1.500 4 4 1.500-4 1.500-1.500 4-1.500-4-4-1.500 4-1.500zM300 84l1.200 3 3 1.200-3 1.200-1.200 3-1.200-3-3-1.200 3-1.200z"/></g>
+  <g class="lune"><circle cx="330" cy="64" r="42" fill="#fff0bf" opacity=".13"/><circle cx="330" cy="64" r="24" fill="#fbecc0"/><circle cx="322" cy="58" r="4" fill="#e9d59c"/><circle cx="336" cy="70" r="5.500" fill="#e9d59c"/><circle cx="337" cy="54" r="2.500" fill="#e9d59c"/></g>
+  <g class="soleil"><circle cx="330" cy="66" r="46" fill="#fff3b8" opacity=".35"/><circle cx="330" cy="66" r="24" fill="#ffe28a"/></g>
+  <g class="nuages" fill="#fff" ><path d="M36 92q4-16 20-13 8-14 23-6 15-3 15 11 12 0 11 8z"/><path d="M196 60q3-11 14-9 7-10 17-4 12-1 11 8 8 0 7 5z"/></g>
+  <path d="M0 214 Q58 156 122 196 T250 186 T400 176 V360 H0Z" fill="var(--c1)"/>
+  <g fill="var(--c2)"><use href="#pin" x="18" y="164"/><use href="#pin" x="52" y="176" /><use href="#pin" x="88" y="172"/><use href="#pin" x="330" y="160"/><use href="#pin" x="362" y="150"/><use href="#pin" x="392" y="164"/><use href="#pin" x="300" y="178"/></g>
+  <path d="M0 250 Q90 214 200 236 T400 226 V360 H0Z" fill="var(--c3)"/>
+
+  <!-- dragon, 1000 livres -->
+  <g class="hote" data-seuil="1000"><g transform="translate(38 0)"><path d="M12 262q-10-26 14-34 20-7 36 6 16 12 12 28z" fill="#5fa08a"/><path d="M20 236l3-9 5 7 5-9 5 8 7-7 3 9 7-5 1 9" fill="#f0b44c"/><path d="M62 262q-2-18 14-20 14-1 20 8 4 7-3 12z" fill="#6fb39a"/><path d="M72 244l-2-10 7 7zM82 242l2-10 5 10z" fill="#f7e3b0"/><path d="M80 252q3 3 6 0" stroke="#234" stroke-width="1.500" fill="none"/><path d="M28 246q10-18 28-10-6 4-6 10-6-3-10 2-5-4-12-2z" fill="#3f7a68"/><path d="M12 260q-10 2-9-8" stroke="#5fa08a" stroke-width="5" fill="none" stroke-linecap="round"/></g></g>
+
+  <!-- tour, 500 livres -->
+  <g class="hote" data-seuil="500"><path d="M296 272V178h34v94z" fill="url(#mur)"/><path d="M296 196h34M296 226h34M296 252h34" stroke="#8a6642" stroke-width="2.500"/><path d="M286 182Q306 158 313 112q7 46 27 70-27 8-54 0z" fill="#4f6fa0"/><path d="M300 168q13 5 26 0M305 150q8 4 16 0" stroke="#7f9cc8" stroke-width="2" fill="none"/><path d="M313 112v-16l13 5-13 5" fill="#f0b44c" stroke="#6b4226" stroke-width="1.500"/><path d="M306 220v-12q0-7 7-7t7 7v12z" fill="#ffd36b" stroke="#6b4226" stroke-width="2"/></g>
+
+  <!-- cheminée de livres -->
+  <g class="fumee" fill="#fff8e6"><circle cx="262" cy="86" r="6"/><circle cx="268" cy="70" r="8"/><circle cx="260" cy="50" r="10"/></g>
+  <g stroke="#3b2418" stroke-width="1"><rect x="246" y="126" width="34" height="11" rx="2" fill="#4f7a56"/><rect x="249" y="116" width="30" height="10" rx="2" fill="#d99a35"/><rect x="245" y="106" width="33" height="10" rx="2" fill="#71486f"/><rect x="250" y="97" width="28" height="9" rx="2" fill="#3f6b91"/></g>
+  <path d="M276 118v6M274 108v6M275 128v7M275 99v5" stroke="#f7eacb" stroke-width="3"/>
+
+  <!-- maison -->
+  <circle cx="203" cy="244" r="118" fill="url(#halo)" class="lueur"/>
+  <path d="M136 292 Q132 246 144 208 H262 Q274 246 270 292Z" fill="url(#mur)"/>
+  <path d="M137 262H269M160 210V292M246 210V292" stroke="#80593a" stroke-width="5"/>
+  <path d="M94 214 C88 150 140 102 204 102 C268 102 318 150 312 214 C290 226 250 217 203 221 C156 217 116 226 94 214Z" fill="url(#toit)"/>
+  <path d="M94 214 C116 226 156 217 203 221 C250 217 290 226 312 214 C300 236 262 231 203 232 C144 231 106 236 94 214Z" fill="#ead2a2"/>
+  <path d="M112 221v8M130 222v9M150 221v10M172 221v10M194 222v10M216 222v10M238 221v10M258 221v9M278 222v8M296 221v6" stroke="#c2a06c" stroke-width="1.500"/>
+  <g fill="#fbeed3"><ellipse cx="136" cy="168" rx="13" ry="10" transform="rotate(-32 136 168)"/><ellipse cx="164" cy="128" rx="9" ry="6.500" transform="rotate(-28 164 128)"/><ellipse cx="248" cy="142" rx="10" ry="8" transform="rotate(24 248 142)"/><ellipse cx="284" cy="184" rx="12" ry="10" transform="rotate(36 284 184)"/><ellipse cx="112" cy="198" rx="7" ry="6"/><ellipse cx="250" cy="198" rx="8" ry="6"/><ellipse cx="206" cy="113" rx="8" ry="4"/></g>
+  <!-- lucarne -->
+  <path d="M176 200v-26q0-26 27-26t27 26v26z" fill="#f3dfb4"/><path d="M168 176q4-38 35-38t35 38q-12-17-35-17t-35 17z" fill="#8c2b24"/>
+  <path d="M187 196v-18q0-15 16-15t16 15v18z" fill="#ffd36b" stroke="#6b4226" stroke-width="3" class="vitre"/><path d="M203 163v33M187 181h32" stroke="#6b4226" stroke-width="2.500"/>
+  <path d="M181 197h44v5h-44z" fill="#6b4226"/>
+  <!-- fenêtres -->
+  <g class="vitre"><path d="M145 262v-14q0-11 9-11t9 11v14z" fill="#ffd36b" stroke="#6b4226" stroke-width="3" transform="translate(-1 -3)"/><path d="M243 259v-14q0-11 10-11t10 11v14z" fill="#ffd36b" stroke="#6b4226" stroke-width="3"/></g>
+  <path d="M153 235v24M144 248h18M253 235v24M243 248h20" stroke="#6b4226" stroke-width="2"/>
+  <path d="M140 260h27v7h-27zM240 260h27v7h-27z" fill="#7a4d2c"/>
+  <g fill="#d96a7e"><circle cx="144" cy="259" r="3.500"/><circle cx="159" cy="259" r="3.500"/><circle cx="246" cy="259" r="3.500"/><circle cx="261" cy="259" r="3.500"/></g><g fill="#f2b84b"><circle cx="152" cy="258" r="3.500"/><circle cx="253" cy="258" r="3.500"/></g>
+  <!-- porte -->
+  <path d="M180 294v-34q0-24 23-24t23 24v34z" fill="#c99a5f"/><path d="M184 294v-33q0-20 19-20t19 20v33z" fill="#3f6b55"/><path d="M193 246v48M203 241v53M213 246v48" stroke="#2c4d3d" stroke-width="1.500"/><circle cx="203" cy="256" r="6.500" fill="#ffd36b" stroke="#c99a5f" stroke-width="2.500"/><circle cx="216" cy="274" r="2.300" fill="#f0b44c"/>
+  <path d="M230 246h7v4" stroke="#3b2418" stroke-width="2" fill="none"/><circle cx="237" cy="256" r="13" fill="url(#halo)"/><rect x="233.500" y="250" width="7" height="10" rx="2" fill="#ffe08a" stroke="#3b2418" stroke-width="1.500"/>
+
+  <!-- sol -->
+  <path d="M0 290 Q100 272 200 290 T400 280 V360 H0Z" fill="var(--sol)"/>
+  <path d="M184 291h38q-2 14 14 26 22 18 16 43h-104q2-26 24-40 14-12 12-29z" fill="#cdb287"/><g fill="#a98d64"><ellipse cx="203" cy="300" rx="12" ry="3.500"/><ellipse cx="212" cy="313" rx="14" ry="4"/><ellipse cx="190" cy="326" rx="15" ry="5"/><ellipse cx="218" cy="334" rx="16" ry="5"/><ellipse cx="186" cy="349" rx="18" ry="6"/></g>
+
+  <!-- hôtes -->
+  <g class="hote" data-seuil="10"><use href="#champi" transform="translate(116 304) scale(1.300)"/><use href="#champi" transform="translate(132 310) scale(.8)"/><use href="#champi" transform="translate(290 302) scale(1.100)"/></g>
+  <g class="hote" data-seuil="25"><g stroke="#4a2c1a" stroke-width="3" fill="none"><path d="M158 322v-34h10M262 326v-36h-10"/></g><circle cx="168" cy="297" r="20" fill="url(#halo)"/><circle cx="252" cy="299" r="20" fill="url(#halo)"/><rect x="163" y="290" width="10" height="13" rx="3" fill="#ffe08a" stroke="#3b2418" stroke-width="2"/><rect x="247" y="292" width="10" height="13" rx="3" fill="#ffe08a" stroke="#3b2418" stroke-width="2"/></g>
+  <g class="hote" data-seuil="50"><g transform="translate(-22 4)"><path d="M322 318q-4-24 12-28 16 2 14 28z" fill="#3a3340"/><circle cx="335" cy="284" r="10" fill="#3a3340"/><path d="M326 280l-1-12 9 6zM344 280l2-12-9 6z" fill="#3a3340"/><path d="M329 284q2 2 4 0M337 284q2 2 4 0" stroke="#f2b84b" stroke-width="1.500" fill="none"/><path d="M334 288h2.500l-1.200 1.500z" fill="#e58e8e"/><path d="M347 314q14 2 11-14" stroke="#3a3340" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M329 303l6 4 6-4v5l-6-3-6 3z" fill="#c9402f"/></g></g>
+  <g class="hote" data-seuil="100"><g fill="#e98aa0"><use href="#fleur" transform="translate(60 330) scale(1.300)"/><use href="#fleur" transform="translate(300 344) scale(1.300)"/><use href="#fleur" transform="translate(372 336) scale(1.200)"/></g><g fill="#a78bd6"><use href="#fleur" transform="translate(78 340) scale(1.100)"/><use href="#fleur" transform="translate(284 338)"/><use href="#fleur" transform="translate(24 336) scale(1.200)"/></g><g fill="#fff3da"><use href="#fleur" transform="translate(44 346) scale(1.100)"/><use href="#fleur" transform="translate(386 350) scale(1.200)"/></g></g>
+
+  <!-- grand arbre -->
+  <g transform="translate(28 0)"><path d="M12 306q10-40 2-96l16-2q-2 60 12 96-16-6-30 2z" fill="#4a2f20"/><path d="M24 236q20-8 32-26" stroke="#4a2f20" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <g fill="var(--arbre)"><circle cx="4" cy="176" r="38"/><circle cx="40" cy="162" r="32"/><circle cx="18" cy="136" r="34"/><circle cx="-8" cy="142" r="30"/></g><g fill="var(--arbre2)"><circle cx="28" cy="142" r="16"/><circle cx="4" cy="124" r="13"/><circle cx="50" cy="164" r="11"/></g>
+  <g class="hote" data-seuil="200"><path d="M46 216q-3-24 10-25 13 1 10 25-10 6-20 0z" fill="#a9764a"/><path d="M50 214q0-14 6-15 6 1 6 15-6 3-12 0z" fill="#f0dab0"/><path d="M47 196l1-9 7 5zM65 196l-1-9-7 5z" fill="#a9764a"/><circle cx="52" cy="197" r="4" fill="#fff6df"/><circle cx="60.500" cy="197" r="4" fill="#fff6df"/><circle cx="52.500" cy="197" r="1.900" fill="#2c1b12"/><circle cx="60" cy="197" r="1.900" fill="#2c1b12"/><path d="M55 200h3l-1.500 3z" fill="#f0b44c"/></g>
+  </g>
+  <g class="hote" data-seuil="350"><path d="M84 322q2-20 24-20 20 0 22 16 0 8-12 8H92q-8 0-8-4z" fill="#d9763a"/><path d="M92 326q-12-2-10-12 3-9 12-8l-3-9 9 6 9-5-1 9q6 5 3 12-6 8-19 7z" fill="#e8894a"/><path d="M90 324q6 5 14 1-2-6-7-6-5 0-7 5z" fill="#fbeed3"/><path d="M90 315q2 2 4 0M101 315q2 2 4 0" stroke="#3b2418" stroke-width="1.500" fill="none"/><circle cx="96" cy="320" r="1.500" fill="#3b2418"/><path d="M128 316q10 2 6 10-8 6-20 2 10-2 14-12z" fill="#fbeed3"/></g>
+  <g class="lucioles" fill="#ffe48a"><circle cx="86" cy="262" r="2.200"/><circle cx="122" cy="240" r="1.800"/><circle cx="306" cy="250" r="2.200"/><circle cx="354" cy="262" r="1.800"/><circle cx="70" cy="300" r="2"/><circle cx="272" cy="316" r="2.200"/><circle cx="376" cy="300" r="1.800"/><circle cx="146" cy="338" r="2"/></g>
+</svg>
+    <h1>La Chaumière <span>aux Livres</span></h1>
+  </div>
+  <div class="maison-bas">
+    <p id="compte"></p>
+    <button class="panneau miel" data-scan="magasin"><svg class="ic"><use href="#i-loupe"/></svg><span><b>L’ai-je déjà ?</b>En magasin, je vérifie un livre</span></button>
+    <button class="panneau" data-scan="maison"><svg class="ic"><use href="#i-livres"/></svg><span><b>Ranger mes livres</b>À la maison, je scanne à la chaîne</span></button>
+    <div id="conseil"></div>
+    <div id="jalon"></div>
+    <div id="recents"></div>
+  </div>
+</section>
+
+<!-- ───────────── ÉTAGÈRES ───────────── -->
+<section id="v-etageres" class="vue" hidden>
+  <header class="tete"><h2>Mes étagères</h2><button class="rond" id="btn-ajout" aria-label="Ajouter un livre à la main"><svg class="ic"><use href="#i-plus"/></svg></button></header>
+  <label class="cherche"><svg class="ic"><use href="#i-loupe"/></svg><input id="q" type="search" placeholder="Titre, auteur, pièce…" autocomplete="off" enterkeyhint="search" aria-label="Chercher dans mes livres"></label>
+  <div class="filtres" id="filtres" role="group" aria-label="Filtres"></div>
+  <div class="barre"><span id="nb"></span><select id="tri" aria-label="Trier"><option value="auteur">Par auteur</option><option value="titre">Par titre</option><option value="recent">Derniers rangés</option></select><button id="vue-mode" class="petit"></button></div>
+  <div id="rayons"></div><div id="sentinelle"></div>
+</section>
+
+<!-- ───────────── ENVIES ───────────── -->
+<section id="v-envies" class="vue" hidden>
+  <header class="tete"><h2>Mes envies</h2><button class="rond" id="btn-envie" aria-label="Ajouter une envie"><svg class="ic"><use href="#i-plus"/></svg></button></header>
+  <p class="intro">Les livres que tu aimerais voir entrer dans la chaumière.</p>
+  <div id="liste-envies"></div>
+</section>
+
+<!-- ───────────── CARNET ───────────── -->
+<section id="v-carnet" class="vue" hidden>
+  <header class="tete"><h2>Le carnet</h2></header>
+  <div class="page">
+    <h3>Sauvegarde</h3>
+    <p id="etat-sauv"></p>
+    <button class="btn plein" id="exporter">Sauvegarder mes livres</button>
+    <label class="btn">Restaurer une sauvegarde<input type="file" id="importer" accept=".json,application/json" class="cache"></label>
+    <button class="btn" id="csv">Exporter la liste pour un tableur</button>
+  </div>
+  <div class="page">
+    <h3>À ton goût</h3>
+    <label class="champ">Ton prénom<input id="prenom" autocomplete="given-name" maxlength="30"></label>
+    <label class="champ">Lumière sur la chaumière<select id="moment"><option value="auto">Selon l’heure</option><option value="jour">Toujours le jour</option><option value="soir">Toujours le soir</option><option value="nuit">Toujours la nuit</option></select></label>
+    <label class="coche"><input type="checkbox" id="son"> Petits sons pendant le scan</label>
+  </div>
+  <div class="page">
+    <h3>Astuces de scan</h3>
+    <ul><li>Tiens le téléphone à une vingtaine de centimètres du code-barres.</li><li>Le bon code commence par 978 ou 979. S’il y en a deux, cache l’autre avec le doigt.</li><li>Un vieux livre sans code-barres ? Ajoute-le avec le bouton + des étagères : son titre suffit.</li><li>Sans réseau, tu peux toujours consulter tes livres. Ceux que tu scannes sont complétés au retour de la connexion.</li></ul>
+  </div>
+  <p class="credit">Fiches et couvertures : Bibliothèque nationale de France et Open Library.</p>
+</section>
+</main>
+
+<nav id="nav" aria-label="Navigation">
+  <button data-vue="maison"><svg class="ic"><use href="#i-maison"/></svg>Maison</button>
+  <button data-vue="etageres"><svg class="ic"><use href="#i-livres"/></svg>Étagères</button>
+  <button class="scan" data-scan="magasin" aria-label="Scanner un livre"><svg class="ic"><use href="#i-scan"/></svg></button>
+  <button data-vue="envies"><svg class="ic"><use href="#i-etoile"/></svg>Envies</button>
+  <button data-vue="carnet"><svg class="ic"><use href="#i-plume"/></svg>Carnet</button>
+</nav>
+
+<!-- ───────────── SCANNER ───────────── -->
+<section id="scanner" hidden aria-label="Scanner">
+  <header><div class="bascule" role="group"><button data-mode="magasin">En magasin</button><button data-mode="maison">À la maison</button></div><button class="rond" id="fermer-scan" aria-label="Fermer"><svg class="ic"><use href="#i-croix"/></svg></button></header>
+  <div class="viseur"><video id="video" playsinline muted autoplay></video>
+    <svg class="lierre" viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true"><path d="M8 60V20Q8 8 20 8H60M240 8h40q12 0 12 12v40M292 140v40q0 12-12 12h-40M60 192H20Q8 192 8 180v-40" fill="none" stroke="#f0b44c" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+    <i class="rayon"></i><p id="cam-etat" role="status"></p><button id="torche" class="rond" hidden aria-label="Lampe"><svg class="ic"><use href="#i-lampe"/></svg></button>
+    <label id="photo" class="btn" hidden>Photographier le code<input type="file" accept="image/*" capture="environment" class="cache"></label></div>
+  <div class="scan-bas">
+    <form id="scan-form" class="cherche"><svg class="ic"><use href="#i-loupe"/></svg><input id="scan-q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Ou tape un titre, un auteur, un ISBN" aria-label="Titre, auteur ou ISBN"></form>
+    <div id="scan-liste"></div>
+  </div>
+</section>
+
+<dialog id="feuille"><div id="feuille-in"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-maison" viewBox="0 0 24 24"><path d="M2.500 12Q4 4 12 4t9.500 8q-9.500 2.500-19 0zM5.500 13v7h13v-7M10 20v-4q0-2 2-2t2 2v4M8 8.500h.1M14 7.500h.1"/></symbol>
+  <symbol id="i-livres" viewBox="0 0 24 24"><path d="M4 4h4v16H4zM8 6h4v14H8zM13 6.500l3.800-1 3.700 14-3.800 1zM4 8h4M8 16h4"/></symbol>
+  <symbol id="i-loupe" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6"/><path d="M15 15l5.500 5.500"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 8V4h4M17 4h4v4M21 16v4h-4M7 20H3v-4M7 8v8M10 8v8M13 8v8M17 8v8"/></symbol>
+  <symbol id="i-etoile" viewBox="0 0 24 24"><path d="M12 3l2.600 6 6.400.6-4.900 4.200 1.500 6.300-5.600-3.400-5.600 3.400 1.500-6.300L3 9.600 9.400 9z"/></symbol>
+  <symbol id="i-plume" viewBox="0 0 24 24"><path d="M4 20Q8 8 20 4q0 11-9 13H7M4 20l8-9"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-croix" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-lampe" viewBox="0 0 24 24"><path d="M8 9h8v9q0 2-2 2h-4q-2 0-2-2zM7 9h10M9 9q0-5 3-5t3 5M12 12v4"/></symbol>
+</svg>
+<script src="zxing.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
